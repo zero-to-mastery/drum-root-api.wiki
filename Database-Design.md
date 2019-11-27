@@ -1,3 +1,3 @@
 TODO: add design
 
-![file:///home/aneesh/Pictures/DB%20design.png](file:///home/aneesh/Pictures/DB%20design.png)
+[[https://github.com/aneesh4995/drum-root-api/blob/master/wiki/images/DB%20design.png]]
